@@ -1,0 +1,9 @@
+COVID-19 GENE EXPRESSION ANALYSIS SUMMARY
+================================================================================
+Dataset: GSE171524
+Analysis Date: 2025-11-10
+
+Epithelial Cells: 23 significant genes
+Myeloid Cells: 34 significant genes
+
+See CSV files for detailed results.

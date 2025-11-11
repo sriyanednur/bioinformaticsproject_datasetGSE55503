@@ -1,0 +1,6 @@
+# ignore specific large data files
+GSE171524_processed_data.csv
+GSE171524_processed_data.parquet
+expression_data.parquet
+# common ignores
+.DS_Store
